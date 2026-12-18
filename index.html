@@ -3,40 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpotIn — Prototype</title>
-  <link rel="stylesheet" href="style.css">
+  <title>SpotIn — Enjoy the Local</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="components.css">
 </head>
 <body>
   <div class="wrap">
     <section class="info">
       <div class="logo">spot<span>in</span>.</div>
-      <span class="tag">Clickable app prototype</span>
-      <h1>Temukan spot seru, atur hangout, tetap hemat.</h1>
-      <p>Prototype SpotIn berdasarkan Business Model Canvas: destinasi hemat, micro-event, slot terverifikasi, transparansi biaya, itinerary bersama, dan fitur mahasiswa.</p>
+      <span class="tag">Enjoy the Local &middot; Prototype</span>
+      <h1>Social micro-event &amp; experience platform.</h1>
+      <p>Temukan spot seru, atur hangout, tetap hemat. Alur inti: <b>Buka Event &rarr; Buka Slot &rarr; Verifikasi Event &rarr; Masuk &amp; Enjoy</b>.</p>
       <p>
         <b>Coba alurnya:</b><br>
         Jelajahi spot &rarr; buka detail &rarr; pesan slot &rarr; verifikasi KTM simulasi &rarr; lihat itinerary.
       </p>
-      <p style="font-size:12px">Data dan pembayaran dalam prototype ini hanya simulasi, bukan transaksi nyata.</p>
+      <p style="font-size:12px">Data, verifikasi KTM, dan pembayaran dalam prototype ini hanya simulasi, bukan transaksi nyata.</p>
     </section>
 
     <div class="phone">
       <div class="status"><span>9:41</span><span>&bull;&bull;&bull; &#9646;</span></div>
-      <div class="toast" id="toast"></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
       <div class="apphead">
         <div class="smallbrand">spot<span>in</span>.</div>
         <div class="avatar">R</div>
       </div>
       <main id="screen"></main>
-      <div class="nav">
-        <button class="on" data-page="home" onclick="go('home', this)"><span>&#8962;</span>Jelajah</button>
-        <button data-page="events" onclick="go('events', this)"><span>&#9719;</span>Event</button>
-        <button data-page="plan" onclick="go('plan', this)"><span>&#9783;</span>Itinerary</button>
-        <button data-page="profile" onclick="go('profile', this)"><span>&#9786;</span>Profil</button>
-      </div>
+      <nav class="nav" aria-label="Navigasi utama">
+        <button type="button" class="on" data-page="home"><span>&#8962;</span>Jelajah</button>
+        <button type="button" data-page="events"><span>&#9719;</span>Event</button>
+        <button type="button" data-page="plan"><span>&#9783;</span>Itinerary</button>
+        <button type="button" data-page="profile"><span>&#9786;</span>Profil</button>
+      </nav>
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
